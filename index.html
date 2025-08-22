@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Standalone Sidebar Component</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="./index.css">
+
+</head>
+<body>
+    <!-- Hamburger Menu Button (Mobile Only) -->
+    <button class="intalock-hamburger" id="intalockHamburger">
+        <div class="intalock-hamburger-line"></div>
+        <div class="intalock-hamburger-line"></div>
+        <div class="intalock-hamburger-line"></div>
+    </button>
+
+    <!-- Sidebar Overlay (Mobile Only) -->
+    <div class="intalock-overlay" id="intalockOverlay"></div>
+
+    <!-- Sidebar -->
+    <div class="intalock-sidebar" id="intalockSidebar">
+        <div class="intalock-sidebar-header">
+            <h1 class="intalock-title" style="text-align: center;">Intalock</h1>
+            <button class="intalock-new-chat-btn">
+                <i class="fas fa-plus"></i>
+                New Chat
+            </button>
+        </div>
+
+        <div class="intalock-chat-list">
+            <div class="intalock-chat-item active">
+                <div class="intalock-chat-avatar intalock-team-avatar">
+                    <i class="fas fa-briefcase"></i>
+                </div>
+                <div class="intalock-chat-content">
+                    <div class="intalock-chat-title">Office teams</div>
+                </div>
+                <div class="intalock-chat-time">20:27</div>
+            </div>
+
+            <div class="intalock-chat-item">
+                <div class="intalock-chat-avatar intalock-user-avatar" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle fill=%22%23e91e63%22 cx=%2250%22 cy=%2250%22 r=%2250%22/><circle fill=%22%23fff%22 cx=%2250%22 cy=%2235%22 r=%2212%22/><ellipse fill=%22%23fff%22 cx=%2250%22 cy=%2275%22 rx=%2218%22 ry=%2215%22/></svg>')">
+                </div>
+                <div class="intalock-chat-content">
+                    <div class="intalock-chat-title">Office teams</div>
+                </div>
+                <div class="intalock-chat-time">14:13</div>
+            </div>
+
+            <div class="intalock-chat-item">
+                <div class="intalock-chat-avatar intalock-user-avatar" style="background-image: url('data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><circle fill=%22%234caf50%22 cx=%2250%22 cy=%2250%22 r=%2250%22/><circle fill=%22%23fff%22 cx=%2250%22 cy=%2235%22 r=%2212%22/><ellipse fill=%22%23fff%22 cx=%2250%22 cy=%2275%22 rx=%2218%22 ry=%2215%22/></svg>')">
+                </div>
+                <div class="intalock-chat-content">
+                    <div class="intalock-chat-title">Product teams</div>
+                    <div class="intalock-chat-preview">What is the upd...</div>
+                </div>
+            </div>
+
+            <div class="intalock-chat-item">
+                <div class="intalock-chat-avatar intalock-generic-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="intalock-chat-content">
+                    <div class="intalock-chat-title">Group Chat</div>
+                </div>
+                <div class="intalock-chat-time">08:55</div>
+            </div>
+
+            <div class="intalock-chat-item">
+                <div class="intalock-chat-avatar intalock-generic-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="intalock-chat-content">
+                    <div class="intalock-chat-title">Launch Plan</div>
+                    <div class="intalock-chat-preview">Sounds good co...</div>
+                </div>
+            </div>
+
+            <div class="intalock-chat-item">
+                <div class="intalock-chat-avatar intalock-generic-avatar">
+                    <i class="fas fa-user"></i>
+                </div>
+                <div class="intalock-chat-content">
+                    <div class="intalock-chat-title">General Chat</div>
+                    <div class="intalock-chat-preview">...</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+
+
+    <!--  -->
+
+   <!-- Header -->
+   <h1 class="logo" style="text-align: center;">Intalock</h1>
+
+
+
+   <!-- body reels -->
+   <!-- Feed -->
+   <div class="feed">
+       <!-- Reel Post -->
+       <div class="post reel-post" data-post-id="1">
+           <div class="reel-image">
+               <div class="wildflower-field"></div>
+               <div class="reel-label">
+                   <span>📹</span>
+                   <span>Reel</span>
+               </div>
+               <div class="like-overlay" onclick="toggleLike(this, 1)">
+                   <span class="heart">🤍</span>
+                   <span class="like-count">0</span>
+               </div>
+           </div>
+           
+           <div class="user-info">
+               <div class="avatar" onclick="viewProfile('Bloomland')">🌸</div>
+               <div class="user-details">
+                   <div class="username">
+                       Bloomland 
+                       <span class="verified">✓</span>
+                   </div>
+                   <!-- time count -->
+                   <div class="timestamp">
+                      <p id="timestamp">1 second ago</p>
+                    
+                   </div>
+               </div>
+               
+           </div>
+           
+           <div class="post-text">Wildflowerp paradise! 😍🌸</div>
+           
+           <div class="post-actions">
+               <div class="action-left">1 hour ago</div>
+               <button class="like-button" onclick="likePost(this, 1)">
+                   <span class="heart">🤍</span>
+                   <span class="count">0</span>
+               </button>
+           </div>
+       </div>
+
+       <!-- Regular Post -->
+       <div class="post regular-post" data-post-id="2">
+           <div class="post-content">
+               <div class="post-avatar" onclick="viewProfile('Jane Doe')">👩</div>
+               <div class="post-body">
+                   <div class="post-header">
+                       <span class="post-username">Jane Doe</span>
+                       <span class="post-timestamp"> 2 hours ago</span>
+                   </div>
+                   <div class="post-message">A beautiful day for a stroll in the park!</div>
+               </div>
+               <div class="post-image" onclick="viewImage(this)">
+                   <div class="park-scene">
+                       <div class="tree"></div>
+                       <div class="tree"></div>
+                       <div class="tree"></div>
+                   </div>
+               </div>
+           </div>
+
+
+           
+           <div class="comment-section">
+               <div class="comment-input">
+                   <div class="comment-avatar">👤</div>
+                   <textarea class="comment-input-field" placeholder="Write a comment..." onkeypress="handleCommentKeyPress(event, 2)" id="text" ></textarea>
+                   <button class="send-button" onclick="postComment(2)">
+                       <span>➤</span>
+                   </button>
+               </div>
+           </div>
+       </div>
+   </div>
+</div>
+
+<!-- Floating hearts container -->
+<div class="floating-hearts" id="floating-hearts"></div>
+
+<!-- Notification --> 
+<div class="notification" id="notification"></div>
+
+
+
+
+<!-- javascript -->
+    <script>
+        // Intalock Sidebar Component JavaScript - Isolated
+        (function() {
+            const hamburger = document.getElementById('intalockHamburger');
+            const sidebar = document.getElementById('intalockSidebar');
+            const overlay = document.getElementById('intalockOverlay');
+            const chatItems = document.querySelectorAll('.intalock-chat-item');
+
+            let sidebarOpen = false;
+
+            // Toggle sidebar function
+            function toggleIntalockSidebar() {
+                sidebarOpen = !sidebarOpen;
+                
+                if (sidebarOpen) {
+                    sidebar.classList.add('show');
+                    overlay.classList.add('show');
+                    hamburger.classList.add('active');
+                    document.body.style.overflow = 'hidden'; // Prevent scrolling when sidebar is open
+                } else {
+                    sidebar.classList.remove('show');
+                    overlay.classList.remove('show');
+                    hamburger.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            }
+
+            // Close sidebar function
+            function closeIntalockSidebar() {
+                if (sidebarOpen) {
+                    sidebarOpen = false;
+                    sidebar.classList.remove('show');
+                    overlay.classList.remove('show');
+                    hamburger.classList.remove('active');
+                    document.body.style.overflow = 'auto';
+                }
+            }
+
+            // Event listeners
+            if (hamburger) {
+                hamburger.addEventListener('click', toggleIntalockSidebar);
+            }
+
+            if (overlay) {
+                overlay.addEventListener('click', closeIntalockSidebar);
+            }
+
+            // Chat item click handlers
+            chatItems.forEach((item) => {
+                item.addEventListener('click', () => {
+                    // Remove active class from all items
+                    chatItems.forEach(chatItem => chatItem.classList.remove('active'));
+                    // Add active class to clicked item
+                    item.classList.add('active');
+                });
+            });
+
+            // Close sidebar on window resize if it becomes desktop size
+            window.addEventListener('resize', () => {
+                if (window.innerWidth > 768 && sidebarOpen) {
+                    closeIntalockSidebar();
+                }
+            });
+
+            // Handle escape key
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'Escape' && sidebarOpen) {
+                    closeIntalockSidebar();
+                }
+            });
+
+            // Handle clicks outside sidebar on mobile
+            document.addEventListener('click', (e) => {
+                if (sidebarOpen && 
+                    !sidebar.contains(e.target) && 
+                    !hamburger.contains(e.target) &&
+                    window.innerWidth <= 768) {
+                    closeIntalockSidebar();
+                }
+            });
+        })();
+
+
+        // 
+
+
+
+
+        // State management
+const postState = {
+    1: { liked: false, likeCount: 0 },
+    2: { liked: false, likeCount: 0 } // Initialize likeCount for post 2
+    };
+    
+    // Like functionality
+    function toggleLike(element, postId) {
+    const isLiked = postState[postId].liked;
+    const heart = element.querySelector('.heart');
+    const countElement = element.querySelector('.like-count');
+    
+    if (!isLiked) {
+    heart.textContent = '❤️';
+    postState[postId].likeCount++;
+    postState[postId].liked = true;
+    createFloatingHeart(element);
+    showNotification('Post liked! 💖');
+    } else {
+    heart.textContent = '🤍';
+    postState[postId].likeCount--;
+    postState[postId].liked = false;
+    showNotification('Like removed');
+    }
+    
+    countElement.textContent = postState[postId].likeCount;
+    }
+    
+    function likePost(button, postId) {
+    const isLiked = postState[postId].liked;
+    const heart = button.querySelector('.heart');
+    const countElement = button.querySelector('.count');
+    
+    if (!isLiked) {
+    heart.textContent = '❤️';
+    button.classList.add('liked');
+    postState[postId].likeCount++;
+    postState[postId].liked = true;
+    createFloatingHeart(button);
+    showNotification('Post liked! 💖');
+    } else {
+    heart.textContent = '🤍';
+    button.classList.remove('liked');
+    postState[postId].likeCount--;
+    postState[postId].liked = false;
+    showNotification('Like removed');
+    }
+    
+    countElement.textContent = postState[postId].likeCount;
+    }
+    
+    // Double-tap functionality
+    let doubleTapTimeout = null;
+    
+    document.querySelectorAll('.reel-image, .post-image').forEach(element => {
+    element.addEventListener('dblclick', function(event) {
+    event.preventDefault();
+    const postElement = this.closest('.post');
+    const postId = postElement.dataset.postId;
+    const likeButton = postElement.querySelector('.like-button');
+    
+    if (likeButton) {
+    likePost(likeButton, postId);
+    }
+    
+    // Create multiple floating hearts for double-click
+    for (let i = 0; i < 3; i++) {
+    setTimeout(() => createFloatingHeart(this), i * 100);
+    }
+    });
+    });
+    
+    // Floating hearts animation
+    function createFloatingHeart(element) {
+    const rect = element.getBoundingClientRect();
+    const heart = document.createElement('div');
+    heart.className = 'floating-heart';
+    heart.textContent = '❤️';
+    heart.style.left = (rect.left + rect.width / 2) + 'px';
+    heart.style.top = (rect.top + rect.height / 2) + 'px';
+    document.getElementById('floating-hearts').appendChild(heart);
+    setTimeout(() => {
+    heart.remove();
+    }, 2000);
+    }
+    
+    // Notification system
+    function showNotification(message) {
+    const notification = document.getElementById('notification');
+    notification.textContent = message;
+    notification.classList.add('show');
+    setTimeout(() => {
+    notification.classList.remove('show');
+    }, 3000);
+    
+    }
+
+// when the reel is double clicked it reacts on both like count
+
+function likePost(button, postId) {
+  const isLiked = postState[postId].liked;
+  const heart = button.querySelector('.heart');
+  const countElement = button.querySelector('.count');
+  const likeOverlay = button.closest('.post').querySelector('.like-overlay .like-count');
+
+  if (!isLiked) {
+    heart.textContent = '❤️';
+    button.classList.add('liked');
+    postState[postId].likeCount++;
+    postState[postId].liked = true;
+    createFloatingHeart(button);
+    showNotification('Post liked! ');
+  } else {
+    heart.textContent = '🤍';
+    button.classList.remove('liked');
+    postState[postId].likeCount--;
+    postState[postId].liked = false;
+    showNotification('Like removed');
+  }
+
+  countElement.textContent = postState[postId].likeCount;
+  if (likeOverlay) {
+    likeOverlay.textContent = postState[postId].likeCount;
+  }
+
+  // Update the other like button
+  const otherLikeButton = button.closest('.post').querySelector('.like-overlay');
+  if (otherLikeButton && button.classList.contains('like-button')) {
+    const otherHeart = otherLikeButton.querySelector('.heart');
+    if (!isLiked) {
+      otherHeart.textContent = '❤️';
+    } else {
+      otherHeart.textContent = '🤍';
+    }
+    otherLikeButton.querySelector('.like-count').textContent = postState[postId].likeCount;
+  } else {
+    const otherLikeButton = button.closest('.post').querySelector('.like-button');
+    if (otherLikeButton) {
+      const otherHeart = otherLikeButton.querySelector('.heart');
+      if (!isLiked) {
+        otherHeart.textContent = '❤️';
+        otherLikeButton.classList.add('liked');
+      } else {
+        otherHeart.textContent = '🤍';
+        otherLikeButton.classList.remove('liked');
+      }
+      otherLikeButton.querySelector('.count').textContent = postState[postId].likeCount;
+    }
+  }
+}
+
+function toggleLike(element, postId) {
+  const isLiked = postState[postId].liked;
+  const heart = element.querySelector('.heart');
+  const countElement = element.querySelector('.like-count');
+  const likeButton = element.closest('.post').querySelector('.like-button');
+
+  if (!isLiked) {
+    heart.textContent = '❤️';
+    postState[postId].likeCount++;
+    postState[postId].liked = true;
+    createFloatingHeart(element);
+    showNotification('Post liked! ');
+  } else {
+    heart.textContent = '🤍';
+    postState[postId].likeCount--;
+    postState[postId].liked = false;
+    showNotification('Like removed');
+  }
+
+  countElement.textContent = postState[postId].likeCount;
+
+  // Update the other like button
+  if (likeButton) {
+    const otherHeart = likeButton.querySelector('.heart');
+    if (!isLiked) {
+      otherHeart.textContent = '❤️';
+      likeButton.classList.add('liked');
+    } else {
+      otherHeart.textContent = '🤍';
+      likeButton.classList.remove('liked');
+    }
+    likeButton.querySelector('.count').textContent = postState[postId].likeCount;
+  }
+}
+
+
+
+
+// 
+
+
+let seconds = 1;
+const timestampElement = document.getElementById('timestamp');
+
+function updateTimestamp() {
+  const minutes = Math.floor(seconds / 60);
+
+  if (minutes > 0) {
+    timestampElement.textContent = `${minutes} minute${minutes > 1 ? 's' : ''} ago`;
+  } else {
+    timestampElement.textContent = `${seconds} second${seconds > 1 ? 's' : ''} ago`;
+  }
+
+  seconds++;
+}
+
+setInterval(updateTimestamp, 1000);
+
+
+
+
+    </script>
+</body>
+</html>

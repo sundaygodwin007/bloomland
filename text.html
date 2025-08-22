@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Timestamp Counter</title>
+</head>
+<body>
+  <p id="timestamp">1 second ago</p>
+
+  <script>
+let seconds = 1;
+const timestampElement = document.getElementById('timestamp');
+
+function updateTimestamp() {
+  const minutes = Math.floor(seconds / 60);
+
+  if (minutes > 0) {
+    timestampElement.textContent = `${minutes} minute${minutes > 1 ? 's' : ''} ago`;
+  } else {
+    timestampElement.textContent = `${seconds} second${seconds > 1 ? 's' : ''} ago`;
+  }
+
+  seconds++;
+}
+
+setInterval(updateTimestamp, 1000);
+  </script>
+</body>
+</html>
